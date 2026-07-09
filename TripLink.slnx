@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="TripLink.API/TripLink.API.csproj" />
+  <Project Path="TripLink.Application/TripLink.Application.csproj" />
+  <Project Path="TripLink.Domain/TripLink.Domain.csproj" />
+  <Project Path="TripLink.Infrastructure/TripLink.Infrastructure.csproj" />
+  <Project Path="TripLink.Persistence/TripLink.Persistence.csproj" />
+</Solution>
