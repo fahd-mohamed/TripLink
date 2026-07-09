@@ -23,7 +23,7 @@ namespace TripLink.API
               ));
             builder.Services.AddScoped<IUserRepository, UserRepository>();
 
-
+             
             builder.Services.AddEndpointsApiExplorer();
             builder.Services.AddSwaggerGen();
             var app = builder.Build();
