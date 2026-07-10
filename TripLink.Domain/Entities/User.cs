@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
+using System.Threading.Channels;
 using System.Threading.Tasks;
 using TripLink.Domain.Common;
 
@@ -50,5 +51,6 @@ namespace TripLink.Domain.Entities
         public Wallet Wallet { get; set; } = null!;
         public ICollection<ShipmentStatusHistory> ShipmentStatusHistories { get; set; }
     = new HashSet<ShipmentStatusHistory>();
+        
     }
 }
