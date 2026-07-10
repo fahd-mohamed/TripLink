@@ -1,10 +1,4 @@
 
-using Microsoft.EntityFrameworkCore;
-using Microsoft.Extensions.Options;
-using TripLink.Application.Interfaces;
-using TripLink.Persistence.Data;
-using TripLink.Persistence.Repositories;
-
 namespace TripLink.API
 {
     public class Program
@@ -18,14 +12,7 @@ namespace TripLink.API
             builder.Services.AddControllers();
             // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
             builder.Services.AddOpenApi();
-            builder.Services.AddDbContext<TripLinkDbContext>(Options =>Options.UseSqlServer(
-                builder.Configuration.GetConnectionString("DefaultConnection")
-              ));
-            builder.Services.AddScoped<IUserRepository, UserRepository>();
 
-
-            builder.Services.AddEndpointsApiExplorer();
-            builder.Services.AddSwaggerGen();
             var app = builder.Build();
 
             // Configure the HTTP request pipeline.

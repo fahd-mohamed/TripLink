@@ -1,7 +1,13 @@
 <Solution>
+  <Folder Name="/Corer/">
+    <Project Path="Domain/Domain.csproj" />
+    <Project Path="Service/Service.csproj" />
+    <Project Path="ServiceAbstraction/ServiceAbstraction.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="Persistence/Persistence.csproj" />
+    <Project Path="Presentation/Presentation.csproj" />
+  </Folder>
+  <Project Path="Shared/Shared.csproj" />
   <Project Path="TripLink.API/TripLink.API.csproj" />
-  <Project Path="TripLink.Application/TripLink.Application.csproj" />
-  <Project Path="TripLink.Domain/TripLink.Domain.csproj" />
-  <Project Path="TripLink.Infrastructure/TripLink.Infrastructure.csproj" />
-  <Project Path="TripLink.Persistence/TripLink.Persistence.csproj" />
 </Solution>
